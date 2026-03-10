@@ -1,0 +1,39 @@
+
+Generated: 2026-03-01 21:01:42
+Forecast Horizon: 24 hours
+
+WEATHER FORECAST:
+----------------------------------------
+  temperature_c: 18.0 - 22.7 (avg: 20.4)
+  humidity_percent: 57.5 - 84.8 (avg: 70.4)
+  wind_speed_kmh: 5.7 - 6.7 (avg: 6.2)
+  solar_radiation_wm2: -28.4 - 596.4 (avg: 190.0)
+  cloud_cover_percent: 9.0 - 18.6 (avg: 14.7)
+
+LOAD FORECAST:
+----------------------------------------
+  Peak Load: 142,930 MW
+  Min Load: 118,324 MW
+  Average: 133,301 MW
+  Total Energy: 3,199,231 MWh
+
+RENEWABLE FORECAST:
+----------------------------------------
+  Solar Peak: 21,916 MW
+  Wind Avg: 6,175 MW
+  Total RE Generation: 361,112 MWh
+
+  Renewable Share: ~11.3% of load
+
+PRICE FORECAST:
+----------------------------------------
+  Peak Price: ₹5,423/MWh
+  Min Price: ₹3,456/MWh
+  Average Price: ₹4,238/MWh
+
+BIDDING STRATEGY:
+----------------------------------------
+  Total Bid Volume: 11,172 MWh
+  Avg Bid Price: ₹4,111/MWh
+  Expected Revenue: ₹46,278,066
+  Avg Acceptance Prob: 30.0%

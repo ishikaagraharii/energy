@@ -1,0 +1,40 @@
+======================================================================
+MARKET PERFORMANCE EVALUATION REPORT
+======================================================================
+
+Generated: 2026-03-01 21:01:40
+
+----------------------------------------------------------------------
+STRATEGY COMPARISON
+----------------------------------------------------------------------
+
+MODERATE:
+  Total Profit: ₹1,247,164,184.26
+  Acceptance Rate: 100.0%
+  Total Energy: 342,000 MWh
+  Profit per MWh: ₹3,646.68
+  vs Best: +0.0%
+
+OPTIMAL:
+  Total Profit: ₹1,227,670,012.47
+  Acceptance Rate: 100.0%
+  Total Energy: 335,160 MWh
+  Profit per MWh: ₹3,662.94
+  vs Best: -1.6%
+
+CONSERVATIVE:
+  Total Profit: ₹1,186,180,720.27
+  Acceptance Rate: 100.0%
+  Total Energy: 324,900 MWh
+  Profit per MWh: ₹3,650.91
+  vs Best: -4.9%
+
+AGGRESSIVE:
+  Total Profit: ₹-180,926,282.63
+  Acceptance Rate: 0.3%
+  Total Energy: 1,000 MWh
+  Profit per MWh: ₹-180,926.28
+  vs Best: -114.5%
+
+✓ RECOMMENDED STRATEGY: MODERATE
+  Expected Profit: ₹1,247,164,184.26
